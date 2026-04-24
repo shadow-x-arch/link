@@ -1,0 +1,9 @@
+[
+  { "id": 1, "header": "Emma Johnson",   "type": "Double",  "status": "In Process",  "target": "205", "limit": "3", "reviewer": "Assign reviewer" },
+  { "id": 2, "header": "Luca Rossi",     "type": "Single",  "status": "In Process",  "target": "107", "limit": "2", "reviewer": "Assign reviewer" },
+  { "id": 3, "header": "Robert Dupont",  "type": "Suite",   "status": "Done",        "target": "201", "limit": "4", "reviewer": "Maria K."    },
+  { "id": 4, "header": "James Miller",   "type": "Suite",   "status": "Checked In",  "target": "201", "limit": "4", "reviewer": "James R."    },
+  { "id": 5, "header": "Sophie Laurent", "type": "Double",  "status": "In Process",  "target": "306", "limit": "3", "reviewer": "Assign reviewer" },
+  { "id": 6, "header": "Sarah Chen",     "type": "Double",  "status": "Checked In",  "target": "104", "limit": "3", "reviewer": "James R."    },
+  { "id": 7, "header": "Amina Torres",   "type": "Single",  "status": "Checked In",  "target": "302", "limit": "2", "reviewer": "James R."    }
+]

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest add button card input label dialog dropdown-menu separator avatar badge table --yes)",
+      "Bash(npm run *)"
+    ]
+  }
+}

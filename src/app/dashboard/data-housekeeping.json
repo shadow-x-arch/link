@@ -1,0 +1,9 @@
+[
+  { "id": 1, "header": "Room 103 Checkout",  "type": "Checkout Clean", "status": "In Process", "target": "103", "limit": "High",   "reviewer": "Maria"   },
+  { "id": 2, "header": "Room 201 Daily",     "type": "Daily Clean",    "status": "In Process", "target": "201", "limit": "Normal", "reviewer": "Carlos"  },
+  { "id": 3, "header": "Room 303 Checkout",  "type": "Checkout Clean", "status": "In Process", "target": "303", "limit": "High",   "reviewer": "Maria"   },
+  { "id": 4, "header": "Room 302 Daily",     "type": "Daily Clean",    "status": "Done",       "target": "302", "limit": "Normal", "reviewer": "Carlos"  },
+  { "id": 5, "header": "Room 104 Deep",      "type": "Deep Clean",     "status": "In Process", "target": "104", "limit": "Normal", "reviewer": "Ana"     },
+  { "id": 6, "header": "Room 311 Checkout",  "type": "Checkout Clean", "status": "Done",       "target": "311", "limit": "High",   "reviewer": "Maria"   },
+  { "id": 7, "header": "Room 206 Daily",     "type": "Daily Clean",    "status": "Done",       "target": "206", "limit": "Normal", "reviewer": "Carlos"  }
+]

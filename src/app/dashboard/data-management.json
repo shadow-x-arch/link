@@ -1,0 +1,9 @@
+[
+  { "id": 1, "header": "April Revenue Report",    "type": "Financial",   "status": "Done",       "target": "24850", "limit": "850",  "reviewer": "CFO"        },
+  { "id": 2, "header": "Occupancy Analysis Q1",   "type": "Operations",  "status": "Done",       "target": "67",    "limit": "12",   "reviewer": "Operations" },
+  { "id": 3, "header": "Staff Performance April", "type": "HR",          "status": "In Process", "target": "94",    "limit": "8",    "reviewer": "HR Dept"    },
+  { "id": 4, "header": "Housekeeping Audit",      "type": "Quality",     "status": "Done",       "target": "87",    "limit": "5",    "reviewer": "QA Team"    },
+  { "id": 5, "header": "May Revenue Forecast",    "type": "Financial",   "status": "In Process", "target": "26000", "limit": "900",  "reviewer": "Assign reviewer" },
+  { "id": 6, "header": "Guest Satisfaction Q1",   "type": "CX",          "status": "Done",       "target": "4.7",   "limit": "5",    "reviewer": "CX Lead"    },
+  { "id": 7, "header": "Maintenance Report Apr",  "type": "Facilities",  "status": "Done",       "target": "203",   "limit": "14",   "reviewer": "Facilities" }
+]
